@@ -121,8 +121,8 @@ overwrites.
 security group, account settings) — no EC2 instances, no RDS.**
 *Alternatives considered:* an unencrypted EBS volume or database for realism.
 *Why this one:* the lab runs on a throwaway account with a spend budget. S3,
-security groups and account settings bill nothing, and every CIS finding the
-week is graded on can be produced with them. The cost is that findings that
+security groups and account settings bill nothing, and every CIS finding this
+lab measures can be produced with them. The cost is that findings that
 need a running instance stay out of scope.
 
 **Decision: GuardDuty stays off and CloudTrail ships to S3 only.**

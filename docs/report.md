@@ -5,7 +5,7 @@ three tools, remediated it in place, and scanned again. This is the proof that
 the posture was cleaned up: every tracked finding went from fail to pass, and
 nothing else got worse.
 
-Account `198811874138` (a throwaway), region `us-east-1`, scanned 2026-11-04.
+Account `REDACTED` (a throwaway), region `us-east-1`, scanned 2026-11-04.
 
 ## Result in one line
 

@@ -1,4 +1,4 @@
-=== TEARDOWN verification, account 198811874138, region us-east-1 ===
+=== TEARDOWN verification, account REDACTED, region us-east-1 ===
 Recorded: 2026-11-04T18:25:47Z
 
 === S3 buckets (expect none) ===
@@ -20,7 +20,7 @@ An error occurred (NoSuchPublicAccessBlockConfiguration) when calling the GetPub
 
 === IAM password policy (expect NoSuchEntity = unset, as baseline) ===
 
-An error occurred (NoSuchEntity) when calling the GetAccountPasswordPolicy operation: The Password Policy with domain name 198811874138 cannot be found.
+An error occurred (NoSuchEntity) when calling the GetAccountPasswordPolicy operation: The Password Policy with domain name REDACTED cannot be found.
 
 === AWS Config recorders (expect none) ===
 {

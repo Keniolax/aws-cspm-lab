@@ -1,4 +1,4 @@
-=== BASELINE for account 198811874138, region us-east-1 ===
+=== BASELINE for account REDACTED, region us-east-1 ===
 Recorded: 2026-11-04T17:39:59Z
 
 === S3 buckets ===
@@ -21,7 +21,7 @@ An error occurred (NoSuchPublicAccessBlockConfiguration) when calling the GetPub
 
 === IAM account password policy ===
 
-An error occurred (NoSuchEntity) when calling the GetAccountPasswordPolicy operation: The Password Policy with domain name 198811874138 cannot be found.
+An error occurred (NoSuchEntity) when calling the GetAccountPasswordPolicy operation: The Password Policy with domain name REDACTED cannot be found.
 
 === AWS Config recorders (us-east-1) ===
 {
